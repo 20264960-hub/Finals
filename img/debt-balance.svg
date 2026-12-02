@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Understand a debt balance</title>
+  <desc id="desc">A balance card separates the amount borrowed from added interest and fees.</desc>
+  <rect width="640" height="360" rx="28" fill="#fff0ef"/>
+  <rect x="112" y="70" width="416" height="220" rx="24" fill="#fff"/>
+  <rect x="146" y="106" width="182" height="20" rx="10" fill="#173d54"/>
+  <rect x="146" y="157" width="290" height="44" rx="16" fill="#eaf1ff"/>
+  <rect x="146" y="157" width="205" height="44" rx="16" fill="#256ff6"/>
+  <rect x="146" y="220" width="290" height="28" rx="14" fill="#ffe1df"/>
+  <rect x="146" y="220" width="102" height="28" rx="14" fill="#ef766e"/>
+  <circle cx="477" cy="179" r="34" fill="#f3bf49"/>
+  <path d="M477 159v41m-14-29h20a10 10 0 0 1 0 20h-13" fill="none" stroke="#173d54" stroke-width="6" stroke-linecap="round"/>
+</svg>

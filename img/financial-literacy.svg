@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Compare financial choices</title>
+  <desc id="desc">A person checks three choices on a simple decision card.</desc>
+  <rect width="640" height="360" rx="28" fill="#eaf1ff"/>
+  <circle cx="142" cy="145" r="52" fill="#256ff6"/>
+  <circle cx="142" cy="128" r="17" fill="#fff"/>
+  <path d="M108 182c7-23 20-34 34-34s27 11 34 34" fill="#fff"/>
+  <rect x="235" y="58" width="300" height="244" rx="22" fill="#fff"/>
+  <rect x="270" y="91" width="130" height="18" rx="9" fill="#173d54"/>
+  <circle cx="285" cy="149" r="12" fill="#12b6d2"/>
+  <path d="m279 149 5 5 9-11" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="309" y="143" width="178" height="12" rx="6" fill="#dbe4ef"/>
+  <circle cx="285" cy="194" r="12" fill="#12b6d2"/>
+  <path d="m279 194 5 5 9-11" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="309" y="188" width="145" height="12" rx="6" fill="#dbe4ef"/>
+  <circle cx="285" cy="239" r="12" fill="#12b6d2"/>
+  <path d="m279 239 5 5 9-11" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="309" y="233" width="160" height="12" rx="6" fill="#dbe4ef"/>
+</svg>

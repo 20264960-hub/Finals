@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Reach a savings goal</title>
+  <desc id="desc">Three stepping stones lead toward a savings target.</desc>
+  <rect width="640" height="360" rx="28" fill="#f1edff"/>
+  <path d="M84 294h470" stroke="#bfc7d4" stroke-width="8" stroke-linecap="round"/>
+  <rect x="118" y="228" width="100" height="60" rx="18" fill="#12b6d2"/>
+  <rect x="260" y="174" width="100" height="114" rx="18" fill="#256ff6"/>
+  <rect x="402" y="116" width="100" height="172" rx="18" fill="#12a875"/>
+  <path d="M157 206v-45m142-9v-48m142-8V59" stroke="#173d54" stroke-width="9" stroke-linecap="round"/>
+  <path d="m143 175 14-14 14 14m114-32 14-14 14 14m114-48 14-14 14 14" fill="none" stroke="#173d54" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="453" cy="87" r="28" fill="#f3bf49"/>
+</svg>

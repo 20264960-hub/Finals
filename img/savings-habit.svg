@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Build a savings habit</title>
+  <desc id="desc">Coins are stacked beside a clear savings jar.</desc>
+  <rect width="640" height="360" rx="28" fill="#e8f8f2"/>
+  <rect x="250" y="112" width="170" height="190" rx="30" fill="#fff" stroke="#12a875" stroke-width="8"/>
+  <path d="M275 112V88h120v24" fill="none" stroke="#12a875" stroke-width="10" stroke-linecap="round"/>
+  <path d="M292 205c22-24 45-24 68 0s40 24 52 3" fill="none" stroke="#12b6d2" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="310" cy="245" r="20" fill="#f3bf49"/>
+  <circle cx="365" cy="260" r="20" fill="#f3bf49"/>
+  <ellipse cx="176" cy="276" rx="52" ry="15" fill="#f3bf49"/>
+  <ellipse cx="176" cy="253" rx="52" ry="15" fill="#ffd66b"/>
+  <ellipse cx="176" cy="230" rx="52" ry="15" fill="#f3bf49"/>
+  <path d="M178 94v78m-20-20 20 20 20-20" fill="none" stroke="#256ff6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

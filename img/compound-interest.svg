@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Compound interest over time</title>
+  <desc id="desc">A rising balance chart shows interest building across three periods.</desc>
+  <rect width="640" height="360" rx="28" fill="#e9f7f5"/>
+  <path d="M112 278V78M112 278h430" fill="none" stroke="#526170" stroke-width="7" stroke-linecap="round"/>
+  <path d="m154 244 105-52 105-61 105-72" fill="none" stroke="#12a875" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="154" cy="244" r="13" fill="#256ff6"/>
+  <circle cx="259" cy="192" r="13" fill="#256ff6"/>
+  <circle cx="364" cy="131" r="13" fill="#256ff6"/>
+  <circle cx="469" cy="59" r="13" fill="#256ff6"/>
+  <rect x="152" y="286" width="62" height="32" rx="12" fill="#dbe4ef"/>
+  <rect x="257" y="270" width="62" height="48" rx="12" fill="#c6e8df"/>
+  <rect x="362" y="251" width="62" height="67" rx="12" fill="#9ad7c3"/>
+  <rect x="467" y="226" width="62" height="92" rx="12" fill="#12a875"/>
+</svg>

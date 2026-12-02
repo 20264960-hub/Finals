@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Plan a budget</title>
+  <desc id="desc">A budget chart separates needs, savings, and other spending.</desc>
+  <rect width="640" height="360" rx="28" fill="#fff4e5"/>
+  <rect x="90" y="56" width="460" height="248" rx="24" fill="#fff"/>
+  <rect x="126" y="92" width="150" height="18" rx="9" fill="#173d54"/>
+  <rect x="126" y="143" width="250" height="28" rx="14" fill="#256ff6"/>
+  <rect x="126" y="143" width="132" height="28" rx="14" fill="#12b6d2"/>
+  <rect x="126" y="193" width="250" height="28" rx="14" fill="#dbe4ef"/>
+  <rect x="126" y="193" width="88" height="28" rx="14" fill="#12a875"/>
+  <rect x="126" y="243" width="250" height="28" rx="14" fill="#dbe4ef"/>
+  <rect x="126" y="243" width="182" height="28" rx="14" fill="#f3bf49"/>
+  <circle cx="448" cy="166" r="54" fill="#eaf1ff"/>
+  <path d="M448 112a54 54 0 0 1 52 40h-52z" fill="#256ff6"/>
+  <path d="M500 152a54 54 0 0 1-71 63l19-49z" fill="#12a875"/>
+  <path d="M429 215a54 54 0 0 1 19-103v54z" fill="#f3bf49"/>
+</svg>

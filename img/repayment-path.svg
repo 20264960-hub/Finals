@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Compare repayment paths</title>
+  <desc id="desc">Two routes show different ways to prioritize debt repayment.</desc>
+  <rect width="640" height="360" rx="28" fill="#f1edff"/>
+  <circle cx="106" cy="184" r="34" fill="#173d54"/>
+  <path d="M140 184h90c38 0 38-82 78-82h172" fill="none" stroke="#256ff6" stroke-width="12" stroke-linecap="round"/>
+  <path d="M140 184h90c38 0 38 82 78 82h172" fill="none" stroke="#12a875" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="480" cy="102" r="26" fill="#256ff6"/>
+  <circle cx="480" cy="266" r="26" fill="#12a875"/>
+  <path d="m472 102 6 6 12-14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m472 266 6 6 12-14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="191" y="168" width="94" height="32" rx="16" fill="#fff"/>
+  <path d="M206 184h62" stroke="#9aa7b6" stroke-width="7" stroke-linecap="round"/>
+</svg>

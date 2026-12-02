@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Emergency savings</title>
+  <desc id="desc">An umbrella shelters a savings jar from unexpected expenses.</desc>
+  <rect width="640" height="360" rx="28" fill="#edf6ff"/>
+  <path d="M120 159a112 112 0 0 1 224 0H120z" fill="#256ff6"/>
+  <path d="M232 159v74c0 34 46 34 46 0" fill="none" stroke="#173d54" stroke-width="12" stroke-linecap="round"/>
+  <path d="M158 196 143 221m77-25-15 25m76-25-15 25" stroke="#12b6d2" stroke-width="8" stroke-linecap="round"/>
+  <rect x="392" y="174" width="130" height="128" rx="24" fill="#fff" stroke="#12a875" stroke-width="8"/>
+  <path d="M414 174v-19h86v19" fill="none" stroke="#12a875" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="436" cy="239" r="15" fill="#f3bf49"/>
+  <circle cx="477" cy="267" r="15" fill="#f3bf49"/>
+  <path d="M384 315h146" stroke="#173d54" stroke-width="8" stroke-linecap="round"/>
+</svg>
